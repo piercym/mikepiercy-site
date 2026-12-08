@@ -1178,6 +1178,29 @@ nav {
 .fd-brief--compact .fd-form-label { font-size: 13px !important; padding-left: 16px !important; }
 .fd-brief--compact .fd-btn { min-height: 42px !important; padding: 12px 16px !important; font-size: 10px !important; }
 @media (max-width: 480px) { .fd-brief:not(.fd-brief--compact) [class*="__content"] { flex-wrap: wrap !important; } .fd-brief:not(.fd-brief--compact) .fd-form-control { border-right: 2px solid rgba(255,255,255,0.2) !important; } .fd-brief:not(.fd-brief--compact) [class*="__footer"], .fd-brief:not(.fd-brief--compact) .fd-btn { width: 100% !important; } }
+
+/* ===== MOBILE NAV (2026-12) ===== */
+.nav-toggle { display: none; background: none; border: none; cursor: pointer; width: 44px; height: 44px; padding: 10px; margin-right: -10px; }
+.nav-toggle span { display: block; height: 2px; background: var(--white); margin: 5px 0; transition: transform 0.25s, opacity 0.2s; }
+nav.nav-open .nav-toggle span:nth-child(1) { transform: translateY(7px) rotate(45deg); }
+nav.nav-open .nav-toggle span:nth-child(2) { opacity: 0; }
+nav.nav-open .nav-toggle span:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
+@media (max-width: 960px) {
+  .nav-logo { font-size: 28px; }
+  .nav-toggle { display: block; }
+  nav .nav-links {
+    display: none; position: absolute; top: 72px; left: 0; right: 0;
+    flex-direction: column; align-items: stretch; gap: 0;
+    background: var(--black); border-bottom: 3px solid var(--red);
+    padding: 8px 0 20px; max-height: calc(100vh - 72px); overflow-y: auto;
+  }
+  nav.nav-open .nav-links { display: flex; }
+  nav .nav-links li a, nav .nav-links li button {
+    width: 100%; text-align: left; font-size: 14px; padding: 16px 24px;
+    border-bottom: 1px solid rgba(255,255,255,0.06);
+  }
+  nav .nav-links li a.nav-cta-btn { margin: 16px 24px 0; width: auto; text-align: center; }
+}
 </style>
 </head>
 <body>
@@ -1185,7 +1208,8 @@ nav {
 <!-- ══ NAV ══ -->
 <nav>
   <a class="nav-logo" onclick="showPage('home')">MICHAEL<span>.</span>PIERCY</a>
-  <ul class="nav-links">
+  <button class="nav-toggle" id="nav-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="nav-links" onclick="toggleNav()"><span></span><span></span><span></span></button>
+  <ul class="nav-links" id="nav-links">
     <li><button onclick="showPage('home')" id="nav-home" class="active">Home</button></li>
     <li><button onclick="showPage('about')" id="nav-about">About</button></li>
     <li><button onclick="showPage('train')" id="nav-train">I Train</button></li>
@@ -2625,7 +2649,16 @@ nav {
 </footer>
 
 <script>
+function toggleNav(force) {
+  const nav = document.querySelector('nav');
+  const open = typeof force === 'boolean' ? force : !nav.classList.contains('nav-open');
+  nav.classList.toggle('nav-open', open);
+  const btn = document.getElementById('nav-toggle');
+  if (btn) { btn.setAttribute('aria-expanded', open); btn.setAttribute('aria-label', open ? 'Close menu' : 'Open menu'); }
+}
+
 function showPage(id) {
+  toggleNav(false);
   // Hide all pages
   document.querySelectorAll('.page').forEach(p => p.classList.remove('active'));
   // Show target
