@@ -1115,6 +1115,21 @@ nav {
   .about-bio { padding: 60px 24px; }
   .about-bio-grid { grid-template-columns: 1fr; gap: 40px; }
 }
+
+/* ===== PARTNER LOGOS (2026-12) ===== */
+.logo-strip-img { height: 26px; width: auto; max-width: 140px; object-fit: contain; display: block; opacity: 0.8; transition: opacity 0.2s; }
+.logo-strip-item:hover .logo-strip-img { opacity: 1; }
+.logo-strip-img.logo-underarmour, .logo-strip-img.logo-ace, .logo-strip-img.logo-core { height: 34px; }
+.logo-strip-img.logo-menshealth { height: 22px; }
+@media (max-width: 960px) {
+  .logo-strip { flex-direction: column; align-items: flex-start; padding: 28px 24px; gap: 16px; }
+  .logo-strip-label { border-right: none; padding-right: 0; margin-right: 0; }
+  .logo-strip-items { gap: 8px; }
+  .logo-strip-item { height: 48px; min-width: 0; padding: 0 14px; }
+  .logo-strip-img { height: 20px; max-width: 110px; }
+  .logo-strip-img.logo-underarmour, .logo-strip-img.logo-ace, .logo-strip-img.logo-core { height: 28px; }
+  .logo-strip-img.logo-menshealth { height: 17px; }
+}
 </style>
 
   <!-- Flodesk Universal Script -->
@@ -1243,13 +1258,13 @@ nav {
   <div class="logo-strip">
     <div class="logo-strip-label">Featured In &amp; Partnered With</div>
     <div class="logo-strip-items">
-      <div class="logo-strip-item"><span class="logo-img-placeholder">Under<br>Armour</span></div>
-      <div class="logo-strip-item"><span class="logo-img-placeholder">TRX</span></div>
-      <div class="logo-strip-item"><span class="logo-img-placeholder">Men's<br>Health</span></div>
-      <div class="logo-strip-item"><span class="logo-img-placeholder">NASM</span></div>
-      <div class="logo-strip-item"><span class="logo-img-placeholder">ACE</span></div>
-      <div class="logo-strip-item"><span class="logo-img-placeholder">Men's<br>Fitness</span></div>
-      <div class="logo-strip-item"><span class="logo-img-placeholder">Shape</span></div>
+      <div class="logo-strip-item"><img class="logo-strip-img logo-underarmour" src="./images/partners/underarmour.png" alt="Under Armour" loading="lazy" /></div>
+      <div class="logo-strip-item"><img class="logo-strip-img logo-trx" src="./images/partners/trx.png" alt="TRX" loading="lazy" /></div>
+      <div class="logo-strip-item"><img class="logo-strip-img logo-menshealth" src="./images/partners/menshealth.png" alt="Men's Health" loading="lazy" /></div>
+      <div class="logo-strip-item"><img class="logo-strip-img logo-nasm" src="./images/partners/nasm.png" alt="NASM" loading="lazy" /></div>
+      <div class="logo-strip-item"><img class="logo-strip-img logo-ace" src="./images/partners/ace.png" alt="ACE" loading="lazy" /></div>
+      <div class="logo-strip-item"><img class="logo-strip-img logo-core" src="./images/partners/core.png" alt="Core Health &amp; Fitness" loading="lazy" /></div>
+      <div class="logo-strip-item"><img class="logo-strip-img logo-shape" src="./images/partners/shape.png" alt="Shape" loading="lazy" /></div>
     </div>
   </div>
 
