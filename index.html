@@ -1095,6 +1095,26 @@ nav {
   .site-footer { padding: 60px 24px 32px; }
   .cta-section { padding: 60px 24px; }
 }
+
+/* ===== ABOUT BIO + HOF (2026-12) ===== */
+.about-bio { background: var(--white-off); padding: 100px 64px; }
+.about-bio-grid { display: grid; grid-template-columns: 0.9fr 1.1fr; gap: 80px; align-items: start; margin-top: 40px; }
+.about-bio-grid .body-text { margin-bottom: 20px; }
+.about-bio-grid .body-text strong { font-weight: 600; color: var(--black); }
+.hof-callout { background: var(--black); border-left: 6px solid var(--red); padding: 36px 32px; margin-top: 24px; }
+.hof-callout-label { font-family: 'Barlow Condensed', sans-serif; font-size: 13px; font-weight: 700; letter-spacing: 0.2em; text-transform: uppercase; color: var(--red-light); margin-bottom: 10px; }
+.hof-callout-title { font-family: 'Bebas Neue', sans-serif; font-size: clamp(34px, 3.2vw, 46px); line-height: 0.95; letter-spacing: 0.02em; color: var(--white); margin-bottom: 14px; }
+.hof-callout p { font-size: 15px; font-weight: 300; line-height: 1.7; color: rgba(255,255,255,0.7); }
+.bio-stats { display: grid; grid-template-columns: repeat(2, 1fr); gap: 2px; background: var(--border-light); margin-top: 0; }
+.bio-stat { background: var(--white); padding: 26px 28px; }
+.bio-stat-num { font-family: 'Bebas Neue', sans-serif; font-size: 44px; line-height: 1; color: var(--red); }
+.bio-stat-label { font-family: 'Barlow Condensed', sans-serif; font-size: 14px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: var(--black); margin-top: 6px; }
+.timeline-year.timeline-hof { color: var(--white); background: var(--red); padding-left: 16px; }
+.timeline-content.timeline-hof-content { background: rgba(196,18,48,0.06); padding-right: 32px; }
+@media (max-width: 960px) {
+  .about-bio { padding: 60px 24px; }
+  .about-bio-grid { grid-template-columns: 1fr; gap: 40px; }
+}
 </style>
 
   <!-- Flodesk Universal Script -->
@@ -1477,6 +1497,37 @@ nav {
     </div>
   </section>
 
+
+  <section class="about-bio">
+    <div class="eyebrow eyebrow-dark">
+      <div class="eyebrow-dot"></div>
+      <span>The Full Bio</span>
+    </div>
+    <h2 class="section-title-md text-black" style="margin-bottom:8px">BUILT ON BOTH SIDES<br><span class="text-red">OF THE GAME.</span></h2>
+    <div class="about-bio-grid">
+      <div>
+        <div class="bio-stats">
+          <div class="bio-stat"><div class="bio-stat-num">200+</div><div class="bio-stat-label">Elite athletes trained</div></div>
+          <div class="bio-stat"><div class="bio-stat-num">20+</div><div class="bio-stat-label">NFL players</div></div>
+          <div class="bio-stat"><div class="bio-stat-num">20+</div><div class="bio-stat-label">MLB organizations</div></div>
+          <div class="bio-stat"><div class="bio-stat-num">100+</div><div class="bio-stat-label">D1 &amp; college athletes</div></div>
+        </div>
+        <div class="hof-callout">
+          <div class="hof-callout-label">2026 · Inaugural Class</div>
+          <div class="hof-callout-title">Hall of Fame Inductee</div>
+          <p>Inducted into the first class of the Armor of God Sports, Entertainment &amp; Leadership Hall of Fame, honoring a career that runs from the outfield to the training floor.</p>
+        </div>
+      </div>
+      <div>
+        <p class="body-text">Michael Piercy has spent 34 years on both sides of athlete development. He played professional baseball as an outfielder in the <strong>Pittsburgh Pirates, New York Mets and Montreal Expos</strong> organizations, then in independent ball with the Newark Bears and Pensacola Pelicans. He was building training programs for teammates long before coaching was ever his title.</p>
+        <p class="body-text">He turned that experience into a career. He earned a BS from Kean University and an MS in Exercise Science &amp; Performance Enhancement from California University of Pennsylvania (now PennWest), then built one of the deepest credential portfolios in the industry: <strong>CSCS*D, RSCC, EXOS XPS, NASM PES and CES, Precision Nutrition Level 2</strong> and more than 60 certifications in total.</p>
+        <p class="body-text">In 2012 he founded <strong>The LAB Performance &amp; Sports Science</strong> in Fairfield, NJ. He has personally trained more than 200 elite athletes, including 20+ NFL players and a Super Bowl champion, players from 20+ MLB organizations, and 100+ Division I and college committed athletes, McDonald's All Americans among them. He has also served as a civilian contractor for every branch of the U.S. military.</p>
+        <p class="body-text">His work has been recognized at every level. He is the <strong>2017 IDEA Personal Trainer of the Year</strong>, the <strong>2013 TRX Overall Instructor of the Year</strong>, one of only a handful of TRX Senior Master Course Instructors worldwide, and in 2026 he was inducted into the inaugural class of the <strong>Armor of God Sports, Entertainment &amp; Leadership Hall of Fame</strong>.</p>
+        <p class="body-text">He is the author of <em>Be A Playmaker</em> and the Men's Health bestseller <em>30 Minute Shred</em>. He has presented for Under Armour, TRX, Core Health &amp; Fitness, Men's Health and Shape, and served on education committees for FIBO, ACE and ACSM. Today he leads The LAB, Piercy Enterprises and Fitness as a Second Language, and speaks to rooms around the world.</p>
+      </div>
+    </div>
+  </section>
+
   <section class="about-timeline">
     <div class="eyebrow eyebrow-dark">
       <div class="eyebrow-dot"></div>
@@ -1484,30 +1535,60 @@ nav {
     </div>
     <h2 class="section-title-md text-black" style="margin-bottom:8px">THE TIMELINE.</h2>
     <div class="about-timeline-grid">
-      <div class="timeline-year">1990</div>
+      <div class="timeline-year">AGE 15</div>
       <div class="timeline-content">
-        <div class="timeline-title">Age 15 — The Beginning</div>
-        <p class="timeline-body">Entered the fitness and sports performance world at age 15. From day one, this wasn't just a job — it was an obsession. The foundation of 34+ years of expertise was laid here.</p>
+        <div class="timeline-title">Into the Game</div>
+        <p class="timeline-body">Entered fitness and sports performance at 15 and never left. 34 years later, still building.</p>
       </div>
       <div class="timeline-year">PRO</div>
       <div class="timeline-content">
-        <div class="timeline-title">Professional Athlete</div>
-        <p class="timeline-body">Competed as a professional athlete — living the reality of elite performance from the inside. The lessons learned at this level inform every program, every coaching session, and every keynote delivered today.</p>
+        <div class="timeline-title">Professional Baseball</div>
+        <p class="timeline-body">Outfielder in the Pittsburgh Pirates, New York Mets and Montreal Expos organizations, then independent ball with the Newark Bears and Pensacola Pelicans. Built training programs for teammates before coaching was ever the title.</p>
+      </div>
+      <div class="timeline-year">EDU</div>
+      <div class="timeline-content">
+        <div class="timeline-title">The Science</div>
+        <p class="timeline-body">BS from Kean University. MS in Exercise Science &amp; Performance Enhancement from California University of Pennsylvania (now PennWest). The start of a 60+ certification portfolio.</p>
+      </div>
+      <div class="timeline-year">2008–11</div>
+      <div class="timeline-content">
+        <div class="timeline-title">Global Educator</div>
+        <p class="timeline-body">Became a TRX Senior Master Course Instructor, one of only a handful worldwide. Delivered performance education for Under Armour, TRX, ACE, NASM, NSCA and ACSM.</p>
       </div>
       <div class="timeline-year">2012</div>
       <div class="timeline-content">
-        <div class="timeline-title">Founded The LAB Performance & Sports Science</div>
-        <p class="timeline-body">Built from scratch in Fairfield, NJ. No template, no franchise, no shortcuts. The LAB was designed to be the facility Michael wished had existed when he was an athlete — science-based, athlete-obsessed, results-driven.</p>
+        <div class="timeline-title">Founded The LAB Performance &amp; Sports Science</div>
+        <p class="timeline-body">Built from scratch in Fairfield, NJ. No template, no franchise, no shortcuts. The facility Michael wished had existed when he was an athlete: science based, athlete obsessed, results driven.</p>
+      </div>
+      <div class="timeline-year">2013</div>
+      <div class="timeline-content">
+        <div class="timeline-title">TRX Overall Instructor of the Year</div>
+        <p class="timeline-body">Named TRX’s top instructor and honored with the F.A.C.E.U.P. Award for attitude, community and inspirational teaching.</p>
+      </div>
+      <div class="timeline-year">2017</div>
+      <div class="timeline-content">
+        <div class="timeline-title">IDEA Personal Trainer of the Year</div>
+        <p class="timeline-body">One of the highest individual honors in the global fitness industry.</p>
       </div>
       <div class="timeline-year">2020+</div>
       <div class="timeline-content">
-        <div class="timeline-title">Pandemic, Flood & Rebuild</div>
-        <p class="timeline-body">COVID-19 shuttered The LAB. Then Hurricane Ida flooded it. The industry rallied — colleagues donated time and resources through crowdfunding to help rebuild. The LAB came back stronger. The experience forged an unshakeable operational foundation.</p>
+        <div class="timeline-title">Pandemic, Flood &amp; Rebuild</div>
+        <p class="timeline-body">COVID-19 shut The LAB down. Then Hurricane Ida flooded it. The industry rallied, colleagues helped fund the rebuild, and The LAB came back stronger.</p>
+      </div>
+      <div class="timeline-year">AUTHOR</div>
+      <div class="timeline-content">
+        <div class="timeline-title">Be A Playmaker &amp; 30 Minute Shred</div>
+        <p class="timeline-body">Author of <em>Be A Playmaker</em>, the book behind his keynote framework, and the Men’s Health bestseller <em>30 Minute Shred</em>.</p>
+      </div>
+      <div class="timeline-year timeline-hof">2026</div>
+      <div class="timeline-content timeline-hof-content">
+        <div class="timeline-title">Hall of Fame Inductee</div>
+        <p class="timeline-body">Inducted into the inaugural class of the Armor of God Sports, Entertainment &amp; Leadership Hall of Fame. A path that started in the outfield, recognized for what it built on the training floor.</p>
       </div>
       <div class="timeline-year">NOW</div>
       <div class="timeline-content">
         <div class="timeline-title">Training. Speaking. Coaching. Building.</div>
-        <p class="timeline-body">The LAB is thriving. The Playmaker Brief reaches 3,500+ athletes and coaches weekly. Fitness as a Second Language educates coaches globally. International speaking engagements continue. The mission keeps expanding.</p>
+        <p class="timeline-body">The LAB is in year 14. Perform by Michael Piercy puts his programs in your pocket. FASL educates coaches worldwide. The Playmaker Brief reaches 3,500+ athletes and coaches every week. The mission keeps expanding.</p>
       </div>
     </div>
   </section>
@@ -1541,8 +1622,8 @@ nav {
       </div>
       <div class="cred-block">
         <div class="cred-block-code">XPS</div>
-        <div class="cred-block-title">Extreme Performance Specialist</div>
-        <p class="cred-block-body">Advanced performance programming for athletes operating at the outer limits of human capability.</p>
+        <div class="cred-block-title">EXOS Performance Specialist</div>
+        <p class="cred-block-body">EXOS advanced performance certification, built on the system used with elite athletes across pro and college sport.</p>
       </div>
       <div class="cred-block">
         <div class="cred-block-code">60+</div>
