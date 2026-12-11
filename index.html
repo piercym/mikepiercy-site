@@ -766,9 +766,11 @@ nav {
   background: var(--black); padding: 100px 64px;
 }
 .speak-formats-grid {
-  display: grid; grid-template-columns: repeat(4, 1fr);
+  display: grid; grid-template-columns: repeat(5, 1fr);
   gap: 2px; background: var(--border-dark); margin-top: 60px;
 }
+@media (max-width: 1280px) { .speak-formats-grid { grid-template-columns: repeat(6, 1fr); } .speak-formats-grid .format-card { grid-column: span 2; } .speak-formats-grid .format-card:nth-child(n+4) { grid-column: span 3; } }
+@media (max-width: 900px) { .speak-formats-grid .format-card, .speak-formats-grid .format-card:nth-child(n+4) { grid-column: auto; } }
 .format-card {
   background: var(--black-2); padding: 40px 32px;
   border-top: 3px solid var(--border-dark); transition: border-color 0.3s;
@@ -1883,6 +1885,11 @@ nav.nav-open .nav-toggle span:nth-child(3) { transform: translateY(-7px) rotate(
         <span class="format-icon">💬</span>
         <div class="format-title">PANEL</div>
         <p class="format-body">Moderator or panelist for industry events, brand summits, and conferences. Direct, informed, and always adds value.</p>
+      </div>
+      <div class="format-card">
+        <span class="format-icon">🎙️</span>
+        <div class="format-title">HOST &amp; MC</div>
+        <p class="format-body">Master of ceremonies for conferences, galas, and award nights. Keeps the energy up, the run of show tight, and the room locked in from open to close.</p>
       </div>
     </div>
   </section>
