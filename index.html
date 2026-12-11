@@ -739,6 +739,19 @@ nav {
   border: 2px solid rgba(255,255,255,0.15);
 }
 
+.speak-gallery { background: var(--black); padding: 100px 64px; }
+.speak-gallery-sub { font-size: 16px; font-weight: 300; line-height: 1.7; color: rgba(255,255,255,0.7); max-width: 560px; }
+.speak-gallery-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; margin-top: 56px; }
+.speak-shot { margin: 0; }
+.speak-shot-img { width: 100%; aspect-ratio: 4/5; overflow: hidden; background: var(--black-3); }
+.speak-shot-img img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform 0.5s; }
+.speak-shot:hover .speak-shot-img img { transform: scale(1.03); }
+.speak-shot figcaption { padding-top: 14px; border-top: 3px solid var(--red); margin-top: 14px; }
+.speak-shot-kicker { display: block; font-size: 10px; font-weight: 700; letter-spacing: 0.2em; text-transform: uppercase; color: var(--red-light); margin-bottom: 4px; }
+.speak-shot-title { display: block; font-family: 'Barlow Condensed', sans-serif; font-weight: 700; font-size: 20px; letter-spacing: 0.04em; text-transform: uppercase; color: var(--white); }
+@media (max-width: 900px) { .speak-gallery { padding: 72px 24px; } .speak-gallery-grid { grid-template-columns: repeat(2, 1fr); gap: 14px; } }
+@media (max-width: 560px) { .speak-gallery-grid { gap: 10px; margin-top: 36px; } .speak-shot figcaption { padding-top: 8px; margin-top: 8px; border-top-width: 2px; } .speak-shot-kicker { font-size: 9px; letter-spacing: 0.14em; } .speak-shot-title { font-size: 14px; } }
+
 .speak-topics {
   background: var(--white); padding: 100px 64px;
 }
@@ -1818,6 +1831,41 @@ nav.nav-open .nav-toggle span:nth-child(3) { transform: translateY(-7px) rotate(
       <div class="logo-strip-item"><img class="logo-strip-img logo-core" src="./images/partners/core.png" alt="Core Health &amp; Fitness" loading="lazy" /></div>
     </div>
   </div>
+
+  <section class="speak-gallery">
+    <div class="eyebrow eyebrow-light">
+      <div class="eyebrow-dot"></div>
+      <span>On Stage</span>
+    </div>
+    <h2 class="section-title-md text-white" style="margin-bottom:16px">IN THE<br>ROOM.</h2>
+    <p class="speak-gallery-sub">From keynote stages to conference floors to school gyms. Different rooms, same standard.</p>
+    <div class="speak-gallery-grid">
+      <figure class="speak-shot">
+        <div class="speak-shot-img"><img src="./images/speaking/keynote-suit.webp" alt="Michael Piercy delivering the keynote at CoreFit Summit DC" loading="lazy" style="object-position:center 20%" /></div>
+        <figcaption><span class="speak-shot-kicker">Keynote</span><span class="speak-shot-title">CoreFit Summit · Washington, DC</span></figcaption>
+      </figure>
+      <figure class="speak-shot">
+        <div class="speak-shot-img"><img src="./images/speaking/corefit-summit-dc.webp" alt="Michael Piercy presenting Build an Elite Fitness Legacy at CoreFit Summit DC" loading="lazy" style="object-position:70% center" /></div>
+        <figcaption><span class="speak-shot-kicker">Keynote Session</span><span class="speak-shot-title">Build an Elite Fitness Legacy</span></figcaption>
+      </figure>
+      <figure class="speak-shot">
+        <div class="speak-shot-img"><img src="./images/speaking/idea-china.webp" alt="Michael Piercy presenting at IDEA China" loading="lazy" style="object-position:center" /></div>
+        <figcaption><span class="speak-shot-kicker">International</span><span class="speak-shot-title">IDEA China</span></figcaption>
+      </figure>
+      <figure class="speak-shot">
+        <div class="speak-shot-img"><img src="./images/speaking/idea-world.webp" alt="Michael Piercy presenting to a crowd at IDEA World" loading="lazy" style="object-position:center" /></div>
+        <figcaption><span class="speak-shot-kicker">Conference</span><span class="speak-shot-title">IDEA World</span></figcaption>
+      </figure>
+      <figure class="speak-shot">
+        <div class="speak-shot-img"><img src="./images/speaking/canfitpro-toronto.webp" alt="Michael Piercy leading a packed session at canfitpro in Toronto" loading="lazy" style="object-position:center 40%" /></div>
+        <figcaption><span class="speak-shot-kicker">Workshop</span><span class="speak-shot-title">canfitpro · Toronto</span></figcaption>
+      </figure>
+      <figure class="speak-shot">
+        <div class="speak-shot-img"><img src="./images/speaking/union-city-career-day.webp" alt="Michael Piercy speaking at a school career day with his bio on the screen" loading="lazy" style="object-position:center" /></div>
+        <figcaption><span class="speak-shot-kicker">Schools</span><span class="speak-shot-title">Career Day · Union City, NJ</span></figcaption>
+      </figure>
+    </div>
+  </section>
 
   <section class="speak-topics">
     <div class="eyebrow eyebrow-dark">
