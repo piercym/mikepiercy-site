@@ -2041,7 +2041,7 @@ nav.nav-open .nav-toggle span:nth-child(3) { transform: translateY(-7px) rotate(
       <div class="coach-option-card featured">
         <span class="coach-option-tag">Most Popular</span>
         <div class="coach-option-title">PLAYMAKER MENTORSHIP</div>
-        <p class="coach-option-body">An ongoing mentorship engagement for coaches committed to real transformation. Bi-weekly calls, full business audit, custom roadmap, and direct access to Michael. Application-based.</p>
+        <p class="coach-option-body">Four weeks of 1:1 calls with Michael, weekly playbook emails, and a live day at The LAB. Founding cohort starts February 1. Four spots, application-based.</p>
         <button class="btn-red" onclick="showPage('mentorship')">Apply Now →</button>
       </div>
       <div class="coach-option-card">
@@ -2923,6 +2923,7 @@ function pageFromPath() {
   return PAGE_IDS.includes(id) ? id : 'home';
 }
 function showPage(id, fromHistory) {
+  if (id === 'mentorship') { location.href = '/mentorship'; return; }
   if (!fromHistory) {
     const path = id === 'home' ? '/' : '/' + id;
     if (location.pathname !== path) history.pushState({ page: id }, '', path);

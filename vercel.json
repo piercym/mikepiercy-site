@@ -43,12 +43,38 @@
       ],
       "destination": "https://beaplaymakerbook.com/",
       "permanent": true
+    },
+    {
+      "source": "/(.*)",
+      "has": [
+        {
+          "type": "host",
+          "value": "buildplaymakers.com"
+        }
+      ],
+      "destination": "https://mikepiercy.com/mentorship",
+      "permanent": false
+    },
+    {
+      "source": "/(.*)",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.buildplaymakers.com"
+        }
+      ],
+      "destination": "https://mikepiercy.com/mentorship",
+      "permanent": false
     }
   ],
   "rewrites": [
     {
       "source": "/book",
       "destination": "/book.html"
+    },
+    {
+      "source": "/mentorship",
+      "destination": "/mentorship.html"
     },
     {
       "source": "/(.*)",
