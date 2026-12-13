@@ -1,5 +1,12 @@
 {
+  "redirects": [
+    { "source": "/(.*)", "has": [{ "type": "host", "value": "playmakerbook.com" }], "destination": "https://beaplaymakerbook.com/", "permanent": true },
+    { "source": "/(.*)", "has": [{ "type": "host", "value": "www.playmakerbook.com" }], "destination": "https://beaplaymakerbook.com/", "permanent": true },
+    { "source": "/(.*)", "has": [{ "type": "host", "value": "www.beaplaymakerbook.com" }], "destination": "https://beaplaymakerbook.com/", "permanent": true }
+  ],
   "rewrites": [
+    { "source": "/", "has": [{ "type": "host", "value": "beaplaymakerbook.com" }], "destination": "/book.html" },
+    { "source": "/book", "destination": "/book.html" },
     { "source": "/(.*)", "destination": "/index.html" }
   ],
   "headers": [
