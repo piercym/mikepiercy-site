@@ -77,6 +77,10 @@
       "destination": "/mentorship.html"
     },
     {
+      "source": "/mastermind",
+      "destination": "/mastermind.html"
+    },
+    {
       "source": "/(.*)",
       "destination": "/index.html"
     }
