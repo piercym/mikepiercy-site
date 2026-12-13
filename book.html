@@ -70,6 +70,9 @@ nav .wrap { display: flex; align-items: center; justify-content: space-between; 
 .cover-rule { width: 56px; height: 4px; background: var(--red); margin: 18px 0; }
 .cover-author { font-family: 'Barlow Condensed', sans-serif; font-weight: 800; font-size: 22px; letter-spacing: 0.1em; text-transform: uppercase; }
 
+.cover-img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; z-index: 2; }
+.cover:has(.cover-img) { padding: 0; }
+
 /* Sections */
 section { padding: 100px 0; }
 .eyebrow { font-weight: 700; font-size: 12px; letter-spacing: 0.2em; text-transform: uppercase; color: var(--red); margin-bottom: 18px; }
@@ -175,13 +178,14 @@ footer a:hover { color: var(--white); }
     <div>
       <div class="badge">The Upcoming Book</div>
       <h1>BE A<br><span class="red">PLAYMAKER.</span></h1>
-      <p class="hero-sub">Players wait for the play. Playmakers make it.</p>
+      <p class="hero-sub">Lessons to make game-changing plays in your sport, business and life.</p>
       <p class="hero-body">The framework Michael Piercy has used to build athletes, everyday adults and the coaches who train them. How Playmakers think, decide and deliver when it counts, on the field and off it.</p>
       <div class="form-label">Get first access when it drops</div>
       <div class="form-box fd-brief" id="fd-book-hero"></div>
       <p class="form-note">Free to join. Unsubscribe anytime.</p>
     </div>
-    <div class="cover" aria-hidden="true">
+    <div class="cover">
+      <img class="cover-img" src="/images/be-a-playmaker-cover.webp" alt="Be A Playmaker by Michael Piercy, MS" onerror="this.remove()">
       <div class="cover-top">A Michael Piercy Book</div>
       <div>
         <div class="cover-title">BE A<br><span class="red">PLAY<br>MAKER</span></div>
