@@ -4,9 +4,9 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Be A Playmaker | The Upcoming Book by Michael Piercy</title>
-<meta name="description" content="Be A Playmaker is the upcoming book from Michael Piercy: former pro ballplayer, 34 years coaching, founder of The LAB. Join the waitlist for first access.">
+<meta name="description" content="Be A Playmaker is the upcoming book from Michael Piercy: former pro ballplayer, 34 years coaching, founder of The LAB. Join the VIP list for first access.">
 <meta property="og:title" content="Be A Playmaker | The Upcoming Book by Michael Piercy">
-<meta property="og:description" content="Players wait for the play. Playmakers make it. Join the waitlist for first access.">
+<meta property="og:description" content="Players wait for the play. Playmakers make it. Join the VIP list for first access.">
 <meta property="og:image" content="https://beaplaymakerbook.com/images/be-a-playmaker-cover.jpg">
 <meta property="og:url" content="https://beaplaymakerbook.com/">
 <meta name="twitter:card" content="summary_large_image">
@@ -108,6 +108,9 @@ h2 { font-family: 'Bebas Neue', sans-serif; font-size: clamp(48px, 6vw, 76px); l
 .perk h3 { font-family: 'Barlow Condensed', sans-serif; font-weight: 800; font-size: 22px; text-transform: uppercase; margin: 8px 0 10px; }
 .perk p { font-size: 16px; line-height: 1.7; color: rgba(8,8,8,0.72); }
 
+.vip-btn { display: inline-block; margin-top: 44px; background: var(--red); color: var(--white); text-decoration: none; font-weight: 700; font-size: 13px; letter-spacing: 0.12em; text-transform: uppercase; padding: 18px 32px; }
+.vip-btn:hover { background: var(--red-dark); }
+
 /* Author */
 .author .wrap { display: grid; grid-template-columns: 0.9fr 1.1fr; gap: 64px; align-items: center; }
 .author-photo { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; filter: grayscale(0.15); border-bottom: 4px solid var(--red); }
@@ -171,7 +174,7 @@ footer a:hover { color: var(--white); }
 <nav>
   <div class="wrap">
     <a class="nav-logo" href="https://mikepiercy.com/">MICHAEL <span>PIERCY</span></a>
-    <a class="nav-cta" href="#waitlist">Join the Waitlist</a>
+    <a class="nav-cta" href="#waitlist">Join the VIP List</a>
   </div>
 </nav>
 
@@ -183,7 +186,7 @@ footer a:hover { color: var(--white); }
       <h1>BE A<br><span class="red">PLAYMAKER.</span></h1>
       <p class="hero-sub">Lessons to make game-changing plays in your sport, business and life.</p>
       <p class="hero-body">The framework Michael Piercy has used to build athletes, everyday adults and the coaches who train them. How Playmakers think, decide and deliver when it counts, on the field and off it.</p>
-      <div class="form-label">Get first access when it drops</div>
+      <div class="form-label">Join the VIP list for the book launch</div>
       <div class="form-box fd-brief" id="fd-book-hero"></div>
       <p class="form-note">Free to join. Unsubscribe anytime.</p>
     </div>
@@ -248,8 +251,8 @@ footer a:hover { color: var(--white); }
 <!-- WAITLIST PERKS -->
 <section class="light">
   <div class="wrap">
-    <div class="eyebrow">Why Join Now</div>
-    <h2>THE WAITLIST<br>GETS IT FIRST.</h2>
+    <div class="eyebrow">VIP Launch List</div>
+    <h2>VIPS GET IT<br>FIRST.</h2>
     <div class="perks">
       <div class="perk">
         <div class="perk-num">01</div>
@@ -263,10 +266,11 @@ footer a:hover { color: var(--white); }
       </div>
       <div class="perk">
         <div class="perk-num">03</div>
-        <h3>Early Supporter Perks</h3>
-        <p>Launch bonuses reserved for the people who were here before day one.</p>
+        <h3>VIP Launch Bonuses</h3>
+        <p>Launch bonuses reserved for the VIPs who were here before day one.</p>
       </div>
     </div>
+    <a class="vip-btn" href="#waitlist">Join the VIP List</a>
   </div>
 </section>
 
@@ -295,7 +299,7 @@ footer a:hover { color: var(--white); }
 <section class="final">
   <div class="wrap">
     <h2>DON'T WAIT<br>FOR THE PLAY.</h2>
-    <p class="lead">Get on the list. Be first in line when Be A Playmaker drops.</p>
+    <p class="lead">Join the VIP list. Be first in line when Be A Playmaker drops.</p>
     <div class="form-box fd-brief fd-brief--on-red" id="fd-book-final"></div>
   </div>
 </section>
@@ -332,7 +336,7 @@ footer a:hover { color: var(--white); }
     containers.forEach(function(sel) { window.fd('form', { formId: BOOK_FORM_ID, containerEl: sel }); });
   } else {
     containers.forEach(function(sel) {
-      document.querySelector(sel).innerHTML = '<div class="form-pending">Waitlist form connects here once the Flodesk form is created.</div>';
+      document.querySelector(sel).innerHTML = '<div class="form-pending">VIP list form connects here once the Flodesk form is created.</div>';
     });
   }
 </script>
