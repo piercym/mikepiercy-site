@@ -1,22 +1,80 @@
 {
   "redirects": [
-    { "source": "/(.*)", "has": [{ "type": "host", "value": "playmakerbook.com" }], "destination": "https://beaplaymakerbook.com/", "permanent": true },
-    { "source": "/(.*)", "has": [{ "type": "host", "value": "www.playmakerbook.com" }], "destination": "https://beaplaymakerbook.com/", "permanent": true },
-    { "source": "/(.*)", "has": [{ "type": "host", "value": "www.beaplaymakerbook.com" }], "destination": "https://beaplaymakerbook.com/", "permanent": true }
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "beaplaymakerbook.com"
+        }
+      ],
+      "destination": "/book",
+      "permanent": false
+    },
+    {
+      "source": "/(.*)",
+      "has": [
+        {
+          "type": "host",
+          "value": "playmakerbook.com"
+        }
+      ],
+      "destination": "https://beaplaymakerbook.com/",
+      "permanent": true
+    },
+    {
+      "source": "/(.*)",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.playmakerbook.com"
+        }
+      ],
+      "destination": "https://beaplaymakerbook.com/",
+      "permanent": true
+    },
+    {
+      "source": "/(.*)",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.beaplaymakerbook.com"
+        }
+      ],
+      "destination": "https://beaplaymakerbook.com/",
+      "permanent": true
+    }
   ],
   "rewrites": [
-    { "source": "/", "has": [{ "type": "host", "value": "beaplaymakerbook.com" }], "destination": "/book.html" },
-    { "source": "/book", "destination": "/book.html" },
-    { "source": "/(.*)", "destination": "/index.html" }
+    {
+      "source": "/book",
+      "destination": "/book.html"
+    },
+    {
+      "source": "/(.*)",
+      "destination": "/index.html"
+    }
   ],
   "headers": [
     {
       "source": "/(.*)",
       "headers": [
-        { "key": "X-Content-Type-Options", "value": "nosniff" },
-        { "key": "X-Frame-Options", "value": "SAMEORIGIN" },
-        { "key": "X-XSS-Protection", "value": "1; mode=block" },
-        { "key": "Content-Security-Policy", "value": "default-src * 'unsafe-inline' 'unsafe-eval' data: blob:; frame-ancestors 'self'" }
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        },
+        {
+          "key": "X-Frame-Options",
+          "value": "SAMEORIGIN"
+        },
+        {
+          "key": "X-XSS-Protection",
+          "value": "1; mode=block"
+        },
+        {
+          "key": "Content-Security-Policy",
+          "value": "default-src * 'unsafe-inline' 'unsafe-eval' data: blob:; frame-ancestors 'self'"
+        }
       ]
     }
   ]
