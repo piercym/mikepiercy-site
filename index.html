@@ -57,6 +57,32 @@
 html { scroll-behavior: smooth; font-size: 16px; }
 body { font-family: 'Barlow', sans-serif; background: var(--white); color: var(--black); overflow-x: hidden; }
 
+/* ══ 2026-12 PIERCY PERFORMANCE GROUP ══ */
+.hero-router .router-ppg { grid-column: 1 / -1; display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 10px; padding: 12px 16px; border: 1px dashed rgba(255,255,255,0.22); color: var(--white); text-decoration: none; font-size: 14px; transition: border-color 0.2s, background 0.2s; }
+.hero-router .router-ppg:hover { border-color: var(--red); border-style: solid; background: rgba(196,18,48,0.12); }
+.hero-router .router-ppg .r-kicker { margin-bottom: 0; }
+.home-ppg { background: var(--black-2); color: var(--white); padding: 96px 64px; border-top: 4px solid var(--red); }
+.home-ppg-inner { max-width: 1240px; margin: 0 auto; display: grid; grid-template-columns: 1.1fr 1fr; gap: 64px; align-items: center; }
+.ppg-mark { display: inline-flex; align-items: center; gap: 12px; margin-bottom: 28px; }
+.ppg-mark b { display: grid; place-items: center; width: 46px; height: 46px; background: var(--red); font-family: 'Barlow Condensed', sans-serif; font-weight: 800; font-size: 18px; letter-spacing: 0.04em; }
+.ppg-mark span { font-family: 'Barlow Condensed', sans-serif; font-weight: 700; font-size: 15px; letter-spacing: 0.14em; text-transform: uppercase; color: rgba(255,255,255,0.75); }
+.home-ppg h2 { font-family: 'Barlow Condensed', sans-serif; font-weight: 800; font-size: clamp(38px, 4.6vw, 60px); line-height: 0.98; text-transform: uppercase; margin-bottom: 22px; }
+.home-ppg p { font-size: 17px; line-height: 1.65; color: rgba(255,255,255,0.75); max-width: 560px; }
+.home-ppg .ppg-tracks { margin: 22px 0 32px; display: flex; flex-wrap: wrap; gap: 8px; }
+.home-ppg .ppg-tracks span { font-size: 13px; font-weight: 600; padding: 7px 12px; border: 1px solid rgba(255,255,255,0.18); color: rgba(255,255,255,0.85); }
+.ppg-cta { display: inline-block; background: var(--red); color: var(--white); text-decoration: none; font-family: 'Barlow Condensed', sans-serif; font-weight: 700; font-size: 17px; letter-spacing: 0.08em; text-transform: uppercase; padding: 16px 28px; transition: background 0.2s; }
+.ppg-cta:hover { background: var(--red-dark); }
+.ppg-stats { display: grid; grid-template-columns: 1fr 1fr; gap: 2px; background: rgba(255,255,255,0.08); }
+.ppg-stat { background: var(--black-2); padding: 28px 24px; border-top: 3px solid var(--red); }
+.ppg-stat b { display: block; font-family: 'Bebas Neue', sans-serif; font-weight: 400; font-size: 64px; line-height: 1; }
+.ppg-stat span { display: block; margin-top: 8px; font-size: 14px; color: rgba(255,255,255,0.65); line-height: 1.4; }
+.speak-ppg { background: var(--white-off); padding: 40px 64px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px 32px; border-top: 4px solid var(--red); }
+.speak-ppg p { font-size: 17px; color: var(--black); max-width: 720px; line-height: 1.5; }
+.speak-ppg p strong { font-family: 'Barlow Condensed', sans-serif; font-weight: 800; font-size: 20px; text-transform: uppercase; letter-spacing: 0.02em; }
+.speak-ppg a { color: var(--red); font-weight: 700; font-size: 14px; letter-spacing: 0.1em; text-transform: uppercase; text-decoration: none; white-space: nowrap; }
+.speak-ppg a:hover { text-decoration: underline; }
+@media (max-width: 900px) { .home-ppg { padding: 72px 24px; } .home-ppg-inner { grid-template-columns: 1fr; gap: 40px; } .speak-ppg { padding: 32px 24px; } .ppg-stat b { font-size: 52px; } }
+
 /* ══ 2026-12 BRAND CLARITY ADDITIONS ══ */
 .hero-router { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; max-width: 520px; margin-bottom: 36px; }
 .hero-router button { background: rgba(255,255,255,0.04); border: 1px solid rgba(255,255,255,0.18); color: var(--white); text-align: left; padding: 14px 16px; cursor: pointer; font-family: 'Barlow', sans-serif; transition: border-color 0.2s, background 0.2s; }
@@ -1382,6 +1408,7 @@ nav.nav-open .nav-toggle span:nth-child(3) { transform: translateY(-7px) rotate(
         <button onclick="showPage('programs')"><span class="r-kicker">40+ and still competing</span><span class="r-label">Train like an athlete →</span></button>
         <button onclick="showPage('coach')"><span class="r-kicker">Coaches &amp; fitness pros</span><span class="r-label">Grow your skills and business →</span></button>
         <button onclick="showPage('speak')"><span class="r-kicker">Event planners &amp; orgs</span><span class="r-label">Book me to speak →</span></button>
+        <a class="router-ppg" href="https://piercyperformancegroup.com" target="_blank" rel="noopener"><span class="r-kicker">Teams &amp; athletic departments</span><span>Piercy Performance Group, my consulting practice →</span></a>
       </div>
       <div class="hero-brief-label">Get the Playmaker Brief, free every week</div>
       <div class="home-hero-form">
@@ -1485,6 +1512,25 @@ nav.nav-open .nav-toggle span:nth-child(3) { transform: translateY(-7px) rotate(
         <div class="service-block-title">I COACH.</div>
         <p class="service-block-desc">Business mentorship for fitness professionals done guessing. 14 years of facility ownership distilled into a blueprint for your career.</p>
         <span class="service-block-cta">Work With Me →</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- PIERCY PERFORMANCE GROUP -->
+  <section class="home-ppg" id="ppg" style="scroll-margin-top:80px">
+    <div class="home-ppg-inner">
+      <div>
+        <div class="ppg-mark"><b>PPG</b><span>Piercy Performance Group</span></div>
+        <h2>For universities and pro organizations.</h2>
+        <p>Piercy Performance Group is my consulting practice for athletic departments and professional teams. I come in as an outside advisor, not another staff hire, to audit your performance program, integrate your technology and educate your staff.</p>
+        <div class="ppg-tracks"><span>Performance Systems Audit</span><span>Technology Integration</span><span>Staff &amp; Coach Education</span><span>Athlete Identity &amp; Culture</span></div>
+        <a class="ppg-cta" href="https://piercyperformancegroup.com" target="_blank" rel="noopener">Visit Piercy Performance Group →</a>
+      </div>
+      <div class="ppg-stats">
+        <div class="ppg-stat"><b>200+</b><span>Elite athletes trained</span></div>
+        <div class="ppg-stat"><b>20+</b><span>NFL players, including a Super Bowl champion</span></div>
+        <div class="ppg-stat"><b>20+</b><span>MLB organizations represented</span></div>
+        <div class="ppg-stat"><b>100+</b><span>Division I and college committed athletes</span></div>
       </div>
     </div>
   </section>
@@ -1702,7 +1748,7 @@ nav.nav-open .nav-toggle span:nth-child(3) { transform: translateY(-7px) rotate(
         <p class="body-text">He turned that experience into a career. He earned a BS from Kean University and an MS in Exercise Science &amp; Performance Enhancement from California University of Pennsylvania (now PennWest), then built one of the deepest credential portfolios in the industry: <strong>CSCS*D, RSCC, EXOS XPS, NASM PES and CES, Precision Nutrition Level 2</strong> and more than 60 certifications in total.</p>
         <p class="body-text">In 2012 he founded <strong>The LAB Performance &amp; Sports Science</strong> in Fairfield, NJ. He has personally trained more than 200 elite athletes, including 20+ NFL players and a Super Bowl champion, players from 20+ MLB organizations, and 100+ Division I and college committed athletes, McDonald's All Americans among them. He has also served as a civilian contractor for every branch of the U.S. military.</p>
         <p class="body-text">His work has been recognized at every level. He is the <strong>2017 IDEA Personal Trainer of the Year</strong>, the <strong>2013 TRX Overall Instructor of the Year</strong>, one of only a handful of TRX Senior Master Course Instructors worldwide, and he is an inductee in the inaugural Class of 2027 of the <strong>Armor of God Sports, Entertainment &amp; Leadership Hall of Fame</strong>.</p>
-        <p class="body-text">He is the author of <em>Be A Playmaker™</em> and the Men's Health bestseller <em>30 Minute Shred</em>. He has presented for Under Armour, TRX, Core Health &amp; Fitness, Men's Health and Shape, and served on education committees for FIBO, ACE and ACSM. Today he leads The LAB, Piercy Enterprises and Fitness as a Second Language, and speaks to rooms around the world.</p>
+        <p class="body-text">He is the author of <em>Be A Playmaker™</em> and the Men's Health bestseller <em>30 Minute Shred</em>. He has presented for Under Armour, TRX, Core Health &amp; Fitness, Men's Health and Shape, and served on education committees for FIBO, ACE and ACSM. Today he leads The LAB, Piercy Enterprises and Fitness as a Second Language, and speaks to rooms around the world. Through <a href="https://piercyperformancegroup.com" target="_blank" rel="noopener" style="color:var(--red);font-weight:600">Piercy Performance Group</a>, he advises university athletic departments and professional sports organizations on performance systems, technology and staff development.</p>
       </div>
     </div>
   </section>
@@ -1990,6 +2036,11 @@ nav.nav-open .nav-toggle span:nth-child(3) { transform: translateY(-7px) rotate(
       </div>
     </div>
   </section>
+
+  <div class="speak-ppg">
+    <p><strong>Want this inside your organization?</strong><br>For athletic departments and pro teams that need more than one day on stage, Piercy Performance Group brings the work in house: systems, technology and staff education.</p>
+    <a href="https://piercyperformancegroup.com" target="_blank" rel="noopener">Piercy Performance Group →</a>
+  </div>
 
   <div class="cta-section">
     <h2 class="cta-section-title">READY TO BOOK MICHAEL?</h2>
@@ -2904,6 +2955,7 @@ nav.nav-open .nav-toggle span:nth-child(3) { transform: translateY(-7px) rotate(
         <li><button onclick="showPage('train')">Train at The LAB</button></li>
         <li><button onclick="showPage('speak')">Book Michael to Speak</button></li>
         <li><button onclick="showPage('coach')">Coach Consulting</button></li>
+        <li><a href="https://piercyperformancegroup.com" target="_blank" rel="noopener">Piercy Performance Group</a></li>
         <li><button onclick="showPage('media')">Press &amp; Podcasts</button></li>
       </ul>
     </div>
