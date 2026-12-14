@@ -65,6 +65,11 @@
       ],
       "destination": "https://mikepiercy.com/mentorship",
       "permanent": false
+    },
+    {
+      "source": "/mastermind",
+      "destination": "/frontoffice",
+      "permanent": false
     }
   ],
   "rewrites": [
@@ -77,8 +82,8 @@
       "destination": "/mentorship.html"
     },
     {
-      "source": "/mastermind",
-      "destination": "/mastermind.html"
+      "source": "/frontoffice",
+      "destination": "/frontoffice.html"
     },
     {
       "source": "/(.*)",
