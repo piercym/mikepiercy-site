@@ -1300,6 +1300,23 @@ nav.nav-open .nav-toggle span:nth-child(3) { transform: translateY(-7px) rotate(
   }
   nav .nav-links li a.nav-cta-btn { margin: 16px 24px 0; width: auto; text-align: center; }
 }
+
+/* ===== BOOK STRIP (2026-12) ===== */
+.book-strip { background: var(--black); padding: 48px 48px; border-top: 1px solid rgba(255,255,255,0.08); border-bottom: 3px solid var(--red); }
+.book-strip-inner { max-width: 1200px; margin: 0 auto; display: flex; align-items: center; gap: 40px; text-decoration: none; color: inherit; }
+.book-strip-cover { width: 160px; height: auto; flex: 0 0 auto; background: #fff; padding: 10px; border-bottom: 3px solid var(--red); }
+.book-strip-copy { flex: 1 1 auto; min-width: 0; }
+.book-strip-kicker { display: block; font-family: 'Barlow Condensed', sans-serif; font-weight: 700; font-size: 13px; letter-spacing: 0.2em; text-transform: uppercase; color: var(--red); margin-bottom: 8px; }
+.book-strip-title { font-family: 'Bebas Neue', sans-serif; font-size: clamp(40px, 5vw, 64px); line-height: 0.95; color: #fff; letter-spacing: 0.02em; }
+.book-strip-sub { color: rgba(255,255,255,0.7); font-size: 16px; line-height: 1.5; margin-top: 10px; max-width: 560px; }
+.book-strip-btn { flex: 0 0 auto; background: var(--red); color: #fff; font-family: 'Barlow Condensed', sans-serif; font-weight: 800; font-size: 16px; letter-spacing: 0.08em; text-transform: uppercase; padding: 16px 28px; transition: background 0.2s; }
+.book-strip-inner:hover .book-strip-btn { background: var(--red-dark); }
+@media (max-width: 768px) {
+  .book-strip { padding: 40px 24px; }
+  .book-strip-inner { flex-direction: column; align-items: flex-start; gap: 20px; }
+  .book-strip-cover { width: 120px; }
+  .book-strip-btn { width: 100%; text-align: center; }
+}
 </style>
 </head>
 <body>
@@ -1314,6 +1331,7 @@ nav.nav-open .nav-toggle span:nth-child(3) { transform: translateY(-7px) rotate(
     <li><button onclick="showPage('speak')" id="nav-speak">Speak</button></li>
     <li><button onclick="showPage('coach')" id="nav-coach">Coaches</button></li>
     <li><button onclick="showPage('about')" id="nav-about">About</button></li>
+    <li><a href="/book" id="nav-book">Book</a></li>
     <li><a onclick="showPage('contact')" class="nav-cta-btn">Contact</a></li>
   </ul>
 </nav>
@@ -1420,6 +1438,19 @@ nav.nav-open .nav-toggle span:nth-child(3) { transform: translateY(-7px) rotate(
       <div class="stat-label">Industry Certifications</div>
     </div>
   </div>
+
+  <!-- BOOK STRIP -->
+  <section class="book-strip">
+    <a href="/book" class="book-strip-inner">
+      <img src="/images/be-a-playmaker-cover.webp" alt="Be A Playmaker book cover" class="book-strip-cover" loading="lazy" width="160" height="160">
+      <div class="book-strip-copy">
+        <span class="book-strip-kicker">The Upcoming Book</span>
+        <div class="book-strip-title">BE A PLAYMAKER<span class="tm">™</span></div>
+        <p class="book-strip-sub">Lessons to make game-changing plays in your sport, business and life. VIPs get it first, plus launch bonuses.</p>
+      </div>
+      <span class="book-strip-btn">Join the VIP List →</span>
+    </a>
+  </section>
 
   <!-- WHAT I DO -->
   <section class="home-services">
@@ -2863,7 +2894,7 @@ nav.nav-open .nav-toggle span:nth-child(3) { transform: translateY(-7px) rotate(
 <footer class="site-footer" id="site-footer">
   <div class="footer-grid">
     <div>
-      <span class="footer-brand-logo" onclick="showPage('home')" style="cursor:pointer">MICHAEL<span style="color:var(--red)">.</span>PIERCY</span>
+      <span class="footer-brand-logo" onclick="showPage('home')" style="cursor:pointer">MICHAEL <span style="color:var(--red)">PIERCY</span></span>
       <p class="footer-brand-tag">Former pro ballplayer. 34 years coaching. I build Playmakers: athletes, everyday adults, and the coaches who train them.</p>
       <div class="fd-brief fd-brief--compact" id="fd-brief-footer" style="max-width:280px"></div>
     </div>
@@ -2881,6 +2912,7 @@ nav.nav-open .nav-toggle span:nth-child(3) { transform: translateY(-7px) rotate(
       <ul class="footer-links-list">
         <li><button onclick="showPage('programs')">Perform App</button></li>
         <li><button onclick="showPage('fasl')">FASL</button></li>
+        <li><a href="https://beaplaymakerbook.com">Be A Playmaker™ Book (VIP List)</a></li>
         <li><button onclick="showPage('mentorship')">Playmaker Mentorship</button></li>
         <li><button onclick="location.href='/frontoffice'">Front Office (Waitlist)</button></li>
       </ul>
