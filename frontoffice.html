@@ -210,7 +210,35 @@ footer a:hover { color: var(--white); }
 </style>
 <style>
 .versus-col h3 small { display:block; font-family:'Barlow',sans-serif; font-size:13px; letter-spacing:0.14em; text-transform:uppercase; opacity:0.6; margin-top:6px; }
-.wl-form .field { margin-bottom: 16px; }
+.wl-form { background: var(--black); color: var(--white); border: 1px solid rgba(255,255,255,0.1); border-top: 6px solid var(--red); }
+.wl-form .form-intro { color: rgba(255,255,255,0.65); }
+.form-note { font-size: 13px; color: rgba(255,255,255,0.45); margin-top: 12px; }
+/* Flodesk inline form, styled to match the site (same rules as mikepiercy.com) */
+.fd-brief [class*="__container"], .fd-brief [class^="ff-"] { background: transparent !important; }
+.fd-brief [class*="__container"] { padding: 0 !important; max-width: none !important; width: 100% !important; margin: 0 !important; }
+.fd-brief [class*="__form"] { padding: 0 !important; margin: 0 !important; max-width: none !important; }
+.fd-brief [class*="__title"], .fd-brief [class*="__subtitle"] { display: none !important; }
+.fd-brief [class*="__content"] { display: flex !important; flex-wrap: nowrap !important; gap: 0 !important; margin: 0 !important; padding: 0 !important; align-items: stretch !important; width: 100% !important; }
+.fd-brief [class*="__fields"] { flex: 1 1 auto !important; display: flex !important; margin: 0 !important; padding: 0 !important; min-width: 0 !important; }
+.fd-brief [class*="__field"] { flex: 1 1 auto !important; margin: 0 !important; padding: 0 !important; width: 100% !important; max-width: none !important; }
+.fd-brief .fd-form-control { width: 100% !important; height: 100% !important; min-height: 56px !important; box-sizing: border-box !important; border: 2px solid rgba(255,255,255,0.2) !important; border-right: none !important; border-radius: 0 !important; padding: 16px 20px !important; font-family: 'Barlow', sans-serif !important; font-size: 15px !important; color: var(--white) !important; background: rgba(255,255,255,0.06) !important; box-shadow: none !important; }
+.fd-brief .fd-form-control:focus { border-color: var(--red) !important; }
+.fd-brief .fd-form-label { font-family: 'Barlow', sans-serif !important; font-size: 15px !important; color: rgba(255,255,255,0.4) !important; padding-left: 20px !important; }
+.fd-brief [class*="__footer"] { flex: 0 0 auto !important; margin: 0 !important; padding: 0 !important; display: flex !important; }
+.fd-brief .fd-btn { height: 100% !important; min-height: 56px !important; margin: 0 !important; border: none !important; border-radius: 0 !important; background: var(--red) !important; color: var(--white) !important; font-family: 'Barlow', sans-serif !important; font-weight: 700 !important; font-size: 12px !important; letter-spacing: 0.12em !important; text-transform: uppercase !important; padding: 16px 26px !important; white-space: nowrap !important; }
+.fd-brief .fd-btn:hover { background: var(--red-dark) !important; }
+.fd-brief [class*="__success"], .fd-brief [class*="__error"] { color: var(--white) !important; text-align: left !important; padding: 12px 0 0 !important; margin: 0 !important; }
+.fd-brief [class*="__success"] *, .fd-brief [class*="__error"] * { color: var(--white) !important; font-family: 'Barlow', sans-serif !important; font-size: 15px !important; text-align: left !important; }
+.fd-brief--on-red .fd-form-control { border-color: rgba(255,255,255,0.35) !important; }
+.fd-brief--on-red .fd-btn { background: var(--black) !important; }
+.fd-brief--on-red .fd-btn:hover { background: var(--black-3) !important; }
+
+@media (max-width: 480px) {
+  .fd-brief [class*="__content"] { flex-wrap: wrap !important; }
+  .fd-brief .fd-form-control { border-right: 2px solid rgba(255,255,255,0.2) !important; }
+  .fd-brief [class*="__footer"], .fd-brief .fd-btn { width: 100% !important; }
+}
+
 .form-pending { border: 2px dashed rgba(8,8,8,0.25); padding: 18px 20px; font-size: 14px; color: rgba(8,8,8,0.7); }
 </style>
 </head>
@@ -382,7 +410,8 @@ footer a:hover { color: var(--white); }
     <div class="apply-form wl-form">
       <div class="form-title">JOIN THE WAITLIST.</div>
       <p class="form-intro">Starting at $297/month. 12 seats. Launching summer 2027.</p>
-      <div id="fd-frontoffice"></div>
+      <div class="fd-brief" id="fd-frontoffice"></div>
+      <p class="form-note">Free to join. No commitment. Unsubscribe anytime.</p>
     </div>
   </div>
 </section>
@@ -427,7 +456,7 @@ footer a:hover { color: var(--white); }
 
   // Flodesk waitlist form. Set FRONTOFFICE_FORM_ID to the ID of the "Playmaker Front Office Waitlist" inline form in Flodesk.
   // Until it's set, a placeholder shows so nobody gets dropped into the wrong segment.
-  var FRONTOFFICE_FORM_ID = '';
+  var FRONTOFFICE_FORM_ID = '6b1f363265cfa3a2f824d22a';
   var box = document.getElementById('fd-frontoffice');
 
   if (FRONTOFFICE_FORM_ID) {
