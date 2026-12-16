@@ -1262,12 +1262,43 @@ nav {
 .eyebrow { align-items: flex-start; line-height: 1.4; }
 .eyebrow-dot { flex-shrink: 0; margin-top: calc(0.7em - 4px); }
 .home-hero-left { container-type: inline-size; }
-.home-hero .eyebrow { font-size: 14px; letter-spacing: 0.14em; white-space: normal; }
-@container (min-width: 420px) { .home-hero .eyebrow { font-size: clamp(12px, 2.5cqi, 15px); white-space: nowrap; } }
+.home-hero .eyebrow { font-size: 15px; letter-spacing: 0.16em; }
+.hero-tagline span { white-space: nowrap; }
+@container (min-width: 440px) { .home-hero .eyebrow { font-size: clamp(15px, 3.2cqi, 19px); white-space: nowrap; } }
 .hero-router button { display: flex; flex-direction: column; justify-content: flex-start; }
 .home-hero-sub { font-size: 18px; max-width: 520px; }
 .hero-router, .hero-brief-label, .home-hero-form, .home-hero-note { width: 100%; max-width: 600px; }
 .hero-lead { font-size: 18px; line-height: 1.75; max-width: 540px; }
+
+/* ══ TYPE FLOOR + CARD ALIGNMENT (Dec 2026) ══ */
+.prog-tag, .prog-full-tag, .service-block-tag, .coach-option-tag, .contact-info-label,
+.home-newsletter-badge, .mc-type, .speak-shot-kicker, .fr-label { font-size: 13px; }
+.logo-strip-label, .home-story-badge-label, .playbook-cover-tag, .stat-label, .cred-pill,
+.contact-label, .contact-social { font-size: 12px; }
+.t-card-name, .t-card-role, .home-newsletter-note, .mc-cta, .featured-row button { font-size: 13px; }
+.playbook-cover-sub, .hof-callout-label { font-size: 14px; }
+.btn-red, .btn-black, .btn-outline-white, .btn-outline-black, .service-block-cta { font-size: 13px; }
+.prog-desc, .prog-full-body, .service-block-desc, .coach-option-body, .cred-block-body,
+.format-body, .topic-body, .mentorship-item-body, .train-card-body { font-size: 16px; line-height: 1.7; }
+.bio-stat-label, .start-card .sc-sub, .start-brief .sc-sub, .home-newsletter-incentive, .cred-block-title { font-size: 15px; }
+.featured-row .fr-label, .media-card .mc-type { font-size: 13px; }
+.media-card .mc-cta, .featured-row button { font-size: 13px; }
+.fd-brief .fd-btn { font-size: 13px !important; }
+.fd-brief--compact .fd-btn { font-size: 12px !important; }
+.book-strip .book-strip-kicker { font-size: 15px; }
+.book-strip .book-strip-sub { font-size: 18px; max-width: 640px; }
+.prog-tag { letter-spacing: 0.14em; }
+/* cards: tag, title, text on top; price / link pinned to the same baseline across a row */
+.prog-card, .prog-full-card, .service-block { display: flex; flex-direction: column; }
+.prog-card { padding: 40px 32px; }
+.prog-title { font-size: 30px; }
+.prog-price { font-size: 30px; margin-top: auto; }
+.prog-desc { margin-bottom: 28px; }
+.service-block-desc { margin-bottom: 36px; }
+.service-block-cta { margin-top: auto; }
+.service-block-tag { position: relative; z-index: 1; }
+.prog-full-price { margin-top: auto; }
+.prog-full-card > a, .prog-full-card > button { align-self: flex-start; }
 </style>
 
   <!-- Flodesk Universal Script -->
@@ -1421,7 +1452,7 @@ nav.nav-open .nav-toggle span:nth-child(3) { transform: translateY(-7px) rotate(
     <div class="home-hero-left">
       <div class="eyebrow eyebrow-light" style="margin-bottom:28px">
         <div class="eyebrow-dot"></div>
-        <span>Michael Piercy · Former Pro Ballplayer · Keynote Speaker</span>
+        <span class="hero-tagline"><span>Former Pro Ballplayer&nbsp;·</span> <span>Keynote Speaker</span></span>
       </div>
       <h1 class="home-hero-headline">
         I BUILD<br>
@@ -1672,25 +1703,25 @@ nav.nav-open .nav-toggle span:nth-child(3) { transform: translateY(-7px) rotate(
       </div>
     </div>
     <div class="programs-4-grid">
-      <a href="https://performbymp.com/start" target="_blank" rel="noopener" class="prog-card fade-in" style="text-decoration:none;display:block">
+      <a href="https://performbymp.com/start" target="_blank" rel="noopener" class="prog-card fade-in" style="text-decoration:none;display:flex">
         <span class="prog-tag">Everyone Starts Here</span>
         <div class="prog-title">Athlete Foundation</div>
         <p class="prog-desc">4 weeks, 3 days a week, about 30 minutes. Rebuild your base the way I rebuild athletes coming off the season.</p>
         <div class="prog-price">$37</div>
       </a>
-      <a href="https://performbymp.com/mash" target="_blank" rel="noopener" class="prog-card fade-in fade-in-d1" style="text-decoration:none;display:block">
+      <a href="https://performbymp.com/mash" target="_blank" rel="noopener" class="prog-card fade-in fade-in-d1" style="text-decoration:none;display:flex">
         <span class="prog-tag">Signature · Longevity</span>
         <div class="prog-title">Middle-Aged Super-Hero</div>
         <p class="prog-desc">Strength, cardio and recovery built for the 40+ athlete. Nutrition and supplement guides included.</p>
         <div class="prog-price">$67</div>
       </a>
-      <a href="https://performbymp.com/athlete" target="_blank" rel="noopener" class="prog-card fade-in fade-in-d2" style="text-decoration:none;display:block">
+      <a href="https://performbymp.com/athlete" target="_blank" rel="noopener" class="prog-card fade-in fade-in-d2" style="text-decoration:none;display:flex">
         <span class="prog-tag">Competitive Lane</span>
         <div class="prog-title">The Everyday Athlete</div>
         <p class="prog-desc">Power, agility, balance and strength, plus a dedicated conditioning day. Train like an athlete, even if your season is life.</p>
         <div class="prog-price">$67</div>
       </a>
-      <a href="https://performbymp.com/join" target="_blank" rel="noopener" class="prog-card fade-in fade-in-d3" style="text-decoration:none;display:block;border-top:3px solid var(--red)">
+      <a href="https://performbymp.com/join" target="_blank" rel="noopener" class="prog-card fade-in fade-in-d3" style="text-decoration:none;display:flex;border-top:3px solid var(--red)">
         <span class="prog-tag">Founding Member · Ends Dec 31, 2026</span>
         <div class="prog-title">All Access</div>
         <p class="prog-desc">All 3 programs, every new phase as it drops, plus both nutrition guides. Join by Dec 31, 2026: $20/mo for your first year, $29/mo after. Starting Jan 1, new members pay $34/mo.</p>
@@ -2017,7 +2048,7 @@ nav.nav-open .nav-toggle span:nth-child(3) { transform: translateY(-7px) rotate(
       </div>
       <div class="topic-card">
         <div class="topic-num">05</div>
-        <div style="font-size:10px;font-weight:700;letter-spacing:0.2em;text-transform:uppercase;color:var(--red);margin-bottom:8px">Selected · 2027 ACSM &amp; ACE Health &amp; Fitness Summit · Chicago, March 6–8</div>
+        <div style="font-size:12px;font-weight:700;letter-spacing:0.2em;text-transform:uppercase;color:var(--red);margin-bottom:8px">Selected · 2027 ACSM &amp; ACE Health &amp; Fitness Summit · Chicago, March 6–8</div>
         <div class="topic-title">Longevity by Design: The Performance Blueprint for Aging Well</div>
         <p class="topic-body">Longevity isn't luck. It's a system. The training, recovery, and lifestyle habits that keep people strong, mobile, and sharp for decades, built into a practical plan clients actually stick with.</p>
       </div>
@@ -2278,7 +2309,7 @@ nav.nav-open .nav-toggle span:nth-child(3) { transform: translateY(-7px) rotate(
     </div>
     <div>
       <div style="background:rgba(0,0,0,0.15);padding:48px;border:1px solid rgba(255,255,255,0.15)">
-        <div style="font-size:10px;font-weight:700;letter-spacing:0.2em;text-transform:uppercase;color:rgba(255,255,255,0.5);margin-bottom:24px">What Makes The Difference</div>
+        <div style="font-size:12px;font-weight:700;letter-spacing:0.2em;text-transform:uppercase;color:rgba(255,255,255,0.5);margin-bottom:24px">What Makes The Difference</div>
         <div style="display:flex;flex-direction:column;gap:16px">
           <div style="display:flex;align-items:center;gap:14px;font-size:14px;color:rgba(255,255,255,0.8);font-weight:300">
             <span style="color:white;font-weight:700">✓</span> Science-based programming — not trends
@@ -2346,7 +2377,7 @@ nav.nav-open .nav-toggle span:nth-child(3) { transform: translateY(-7px) rotate(
         <a href="https://performbymp.com/" target="_blank" rel="noopener" class="btn-red" style="text-decoration:none">Get Access to Perform →</a>
         <a href="https://performbymp.com/" target="_blank" rel="noopener" class="btn-outline-white" style="text-decoration:none">View All Programs</a>
       </div>
-      <p style="font-size:11px;color:rgba(255,255,255,0.3);margin-top:16px;letter-spacing:0.08em">Free account · Programs from $37 · All Access $20/mo for Founding Members who join by Dec 31, 2026</p>
+      <p style="font-size:13px;color:rgba(255,255,255,0.3);margin-top:16px;letter-spacing:0.08em">Free account · Programs from $37 · All Access $20/mo for Founding Members who join by Dec 31, 2026</p>
     </div>
     <div style="position:relative;overflow:hidden">
       <img src="./images/DD224303-E862-4B81-9B5D-E61488B71DFC.JPG" alt="Michael Piercy Training" style="width:100%;height:100%;object-fit:cover;object-position:center top;min-height:600px;display:block">
@@ -2390,7 +2421,7 @@ nav.nav-open .nav-toggle span:nth-child(3) { transform: translateY(-7px) rotate(
         <div class="prog-full-title">Athlete Foundation</div>
         <p class="prog-full-body">Four weeks to rebuild your base the way I rebuild athletes coming off the season: movement quality first, then strength, then conditioning. 3 days a week, about 30 minutes, with a week 4 retest.</p>
         <div class="prog-full-price" style="margin-bottom:8px">$37</div>
-        <div style="font-size:11px;color:var(--gray);margin-bottom:20px">one-time, yours to keep</div>
+        <div style="font-size:13px;color:var(--gray);margin-bottom:20px">one-time, yours to keep</div>
         <a href="https://performbymp.com/start" target="_blank" rel="noopener" class="btn-outline-black" style="text-decoration:none">Start Here →</a>
       </div>
       <div class="prog-full-card" style="border-top:3px solid var(--red)">
@@ -2398,7 +2429,7 @@ nav.nav-open .nav-toggle span:nth-child(3) { transform: translateY(-7px) rotate(
         <div class="prog-full-title">Middle-Aged Super-Hero</div>
         <p class="prog-full-body">Phase 1 is live: 4 weeks, 7 days a week, gym or home. Strength, cardio and recovery built for the 40+ athlete. Nutrition and supplement guides included.</p>
         <div class="prog-full-price" style="margin-bottom:8px">$67</div>
-        <div style="font-size:11px;color:var(--gray);margin-bottom:20px">one-time or included in All Access</div>
+        <div style="font-size:13px;color:var(--gray);margin-bottom:20px">one-time or included in All Access</div>
         <a href="https://performbymp.com/mash" target="_blank" rel="noopener" class="btn-red" style="text-decoration:none">Get MASH →</a>
       </div>
       <div class="prog-full-card">
@@ -2406,7 +2437,7 @@ nav.nav-open .nav-toggle span:nth-child(3) { transform: translateY(-7px) rotate(
         <div class="prog-full-title">The Everyday Athlete</div>
         <p class="prog-full-body">Phase 1 is live: 4 weeks of power, agility, balance and strength, plus a dedicated conditioning day. Train like an athlete, even if your season is life. Gym, home, or park.</p>
         <div class="prog-full-price" style="margin-bottom:8px">$67</div>
-        <div style="font-size:11px;color:var(--gray);margin-bottom:20px">one-time or included in All Access</div>
+        <div style="font-size:13px;color:var(--gray);margin-bottom:20px">one-time or included in All Access</div>
         <a href="https://performbymp.com/athlete" target="_blank" rel="noopener" class="btn-outline-black" style="text-decoration:none">Get Program →</a>
       </div>
     </div>
@@ -2414,15 +2445,15 @@ nav.nav-open .nav-toggle span:nth-child(3) { transform: translateY(-7px) rotate(
     <!-- MEMBERSHIP CTA -->
     <div style="background:var(--black);padding:56px 64px;display:grid;grid-template-columns:1fr auto;gap:60px;align-items:center">
       <div>
-        <div style="font-size:9px;font-weight:700;letter-spacing:0.22em;text-transform:uppercase;color:var(--red);margin-bottom:16px">Founding Member · Ends Dec 31, 2026</div>
+        <div style="font-size:12px;font-weight:700;letter-spacing:0.22em;text-transform:uppercase;color:var(--red);margin-bottom:16px">Founding Member · Ends Dec 31, 2026</div>
         <h3 style="font-family:'Bebas Neue',sans-serif;font-size:44px;color:var(--white);letter-spacing:0.04em;margin-bottom:12px">ALL ACCESS.</h3>
         <p style="font-size:15px;font-weight:300;line-height:1.7;color:rgba(255,255,255,0.6);max-width:500px">All 3 programs (a $171 value), every new phase as it drops, plus both nutrition guides. Join by Dec 31, 2026 and pay $20/mo for your first 12 months, then $29/mo after that. Starting Jan 1, 2027, new members pay $34/mo.</p>
       </div>
       <div style="text-align:center;min-width:200px">
         <div style="font-family:'Bebas Neue',sans-serif;font-size:72px;color:var(--white);line-height:1">$20</div>
-        <div style="font-size:11px;font-weight:700;letter-spacing:0.16em;text-transform:uppercase;color:rgba(255,255,255,0.3);margin-bottom:24px">per month · first 12 months</div>
+        <div style="font-size:13px;font-weight:700;letter-spacing:0.16em;text-transform:uppercase;color:rgba(255,255,255,0.3);margin-bottom:24px">per month · first 12 months</div>
         <a href="https://performbymp.com/join" target="_blank" rel="noopener" class="btn-red" style="text-decoration:none;width:100%;justify-content:center">Lock It In →</a>
-        <div style="font-size:11px;color:rgba(255,255,255,0.25);margin-top:10px">Then $29/mo · $34/mo for new members after Dec 31 · Cancel anytime</div>
+        <div style="font-size:13px;color:rgba(255,255,255,0.25);margin-top:10px">Then $29/mo · $34/mo for new members after Dec 31 · Cancel anytime</div>
       </div>
     </div>
   </section>
@@ -2440,7 +2471,7 @@ nav.nav-open .nav-toggle span:nth-child(3) { transform: translateY(-7px) rotate(
         <span class="prog-full-tag">One Time</span>
         <div class="prog-full-title">Game Plan</div>
         <div class="prog-full-price" style="margin:12px 0 4px">$147</div>
-        <div style="font-size:11px;color:var(--gray);margin-bottom:16px">one-time</div>
+        <div style="font-size:13px;color:var(--gray);margin-bottom:16px">one-time</div>
         <ul style="list-style:none;padding:0;margin:0 0 24px;font-size:14px;font-weight:300;line-height:1.9;color:rgba(8,8,8,0.7)"><li>✦ Athlete Foundation program</li><li>✦ Assessment intake</li><li>✦ 30-minute call with me</li><li>✦ Program adjusted to your body and schedule</li></ul>
         <a href="https://performbymp.com/coach" target="_blank" rel="noopener" class="btn-outline-black" style="text-decoration:none">Get Your Game Plan →</a>
       </div>
@@ -2448,7 +2479,7 @@ nav.nav-open .nav-toggle span:nth-child(3) { transform: translateY(-7px) rotate(
         <span class="prog-full-tag">Most Popular</span>
         <div class="prog-full-title">Roster</div>
         <div class="prog-full-price" style="margin:12px 0 4px">$297</div>
-        <div style="font-size:11px;color:var(--gray);margin-bottom:16px">per month · or $797 every 3 months</div>
+        <div style="font-size:13px;color:var(--gray);margin-bottom:16px">per month · or $797 every 3 months</div>
         <ul style="list-style:none;padding:0;margin:0 0 24px;font-size:14px;font-weight:300;line-height:1.9;color:rgba(8,8,8,0.7)"><li>✦ Weekly check-ins with my feedback</li><li>✦ Form review on your videos</li><li>✦ Monthly call with me</li><li>✦ Every Perform program unlocked</li></ul>
         <a href="https://performbymp.com/coach" target="_blank" rel="noopener" class="btn-red" style="text-decoration:none">Join the Roster →</a>
       </div>
@@ -2456,7 +2487,7 @@ nav.nav-open .nav-toggle span:nth-child(3) { transform: translateY(-7px) rotate(
         <span class="prog-full-tag">Limited to 10 Athletes</span>
         <div class="prog-full-title">Pro</div>
         <div class="prog-full-price" style="margin:12px 0 4px">$797</div>
-        <div style="font-size:11px;color:var(--gray);margin-bottom:16px">per month · application only</div>
+        <div style="font-size:13px;color:var(--gray);margin-bottom:16px">per month · application only</div>
         <ul style="list-style:none;padding:0;margin:0 0 24px;font-size:14px;font-weight:300;line-height:1.9;color:rgba(8,8,8,0.7)"><li>✦ Fully custom programming</li><li>✦ Weekly call with me</li><li>✦ Film review and priority access</li></ul>
         <a href="https://performbymp.com/apply" target="_blank" rel="noopener" class="btn-outline-black" style="text-decoration:none">Apply for Pro →</a>
       </div>
@@ -2524,28 +2555,28 @@ nav.nav-open .nav-toggle span:nth-child(3) { transform: translateY(-7px) rotate(
             <div style="width:3px;height:100%;background:var(--red);flex-shrink:0;margin-top:4px;min-height:40px"></div>
             <div>
               <div style="font-size:14px;font-weight:600;color:var(--white);margin-bottom:4px">A Premium Education Platform</div>
-              <div style="font-size:13px;font-weight:300;color:rgba(255,255,255,0.45);line-height:1.6">Courses, frameworks, and resources built specifically for fitness professionals — not general audiences.</div>
+              <div style="font-size:15px;font-weight:300;color:rgba(255,255,255,0.45);line-height:1.6">Courses, frameworks, and resources built specifically for fitness professionals — not general audiences.</div>
             </div>
           </div>
           <div style="display:flex;gap:16px;align-items:flex-start">
             <div style="width:3px;background:var(--red);flex-shrink:0;margin-top:4px;min-height:40px"></div>
             <div>
               <div style="font-size:14px;font-weight:600;color:var(--white);margin-bottom:4px">Built on 34 Years of Real Coaching</div>
-              <div style="font-size:13px;font-weight:300;color:rgba(255,255,255,0.45);line-height:1.6">Not theory from a textbook. Methodology forged coaching athletes from youth to professional level over three decades.</div>
+              <div style="font-size:15px;font-weight:300;color:rgba(255,255,255,0.45);line-height:1.6">Not theory from a textbook. Methodology forged coaching athletes from youth to professional level over three decades.</div>
             </div>
           </div>
           <div style="display:flex;gap:16px;align-items:flex-start">
             <div style="width:3px;background:var(--red);flex-shrink:0;margin-top:4px;min-height:40px"></div>
             <div>
               <div style="font-size:14px;font-weight:600;color:var(--white);margin-bottom:4px">For Coaches Who Take the Craft Seriously</div>
-              <div style="font-size:13px;font-weight:300;color:rgba(255,255,255,0.45);line-height:1.6">Not for coaches looking for shortcuts. Built for the ones committed to mastering the profession for the long haul.</div>
+              <div style="font-size:15px;font-weight:300;color:rgba(255,255,255,0.45);line-height:1.6">Not for coaches looking for shortcuts. Built for the ones committed to mastering the profession for the long haul.</div>
             </div>
           </div>
           <div style="display:flex;gap:16px;align-items:flex-start">
             <div style="width:3px;background:var(--red);flex-shrink:0;margin-top:4px;min-height:40px"></div>
             <div>
               <div style="font-size:14px;font-weight:600;color:var(--white);margin-bottom:4px">The Business of Coaching — Included</div>
-              <div style="font-size:13px;font-weight:300;color:rgba(255,255,255,0.45);line-height:1.6">Because being a great coach and building a great coaching business require two completely different skillsets. FASL covers both.</div>
+              <div style="font-size:15px;font-weight:300;color:rgba(255,255,255,0.45);line-height:1.6">Because being a great coach and building a great coaching business require two completely different skillsets. FASL covers both.</div>
             </div>
           </div>
         </div>
@@ -2580,7 +2611,7 @@ nav.nav-open .nav-toggle span:nth-child(3) { transform: translateY(-7px) rotate(
         <p class="body-text">The coaches inside FASL are done collecting credentials and ready to build real mastery. They want to understand the why behind what they do, communicate it with authority, and build a professional practice that reflects how seriously they take this work.</p>
       </div>
       <div>
-        <div style="font-size:10px;font-weight:700;letter-spacing:0.2em;text-transform:uppercase;color:var(--gray);margin-bottom:24px">FASL is built for you if...</div>
+        <div style="font-size:12px;font-weight:700;letter-spacing:0.2em;text-transform:uppercase;color:var(--gray);margin-bottom:24px">FASL is built for you if...</div>
         <div style="display:flex;flex-direction:column;gap:2px;background:var(--border-light)">
           <div class="check-item" style="background:var(--white);padding:18px 24px">You have certifications but feel like something is still missing in your coaching</div>
           <div class="check-item" style="background:var(--white);padding:18px 24px">You struggle to explain your methodology in a way that connects with clients</div>
@@ -2626,7 +2657,7 @@ nav.nav-open .nav-toggle span:nth-child(3) { transform: translateY(-7px) rotate(
     </div>
     <div style="margin-top:40px;padding:32px 40px;background:rgba(255,255,255,0.03);border:1px solid var(--border-dark);display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:24px">
       <div>
-        <div style="font-size:11px;font-weight:700;letter-spacing:0.18em;text-transform:uppercase;color:var(--red);margin-bottom:8px">How It Works</div>
+        <div style="font-size:13px;font-weight:700;letter-spacing:0.18em;text-transform:uppercase;color:var(--red);margin-bottom:8px">How It Works</div>
         <div style="font-size:15px;font-weight:300;color:rgba(255,255,255,0.65)">Buy each course on its own, with lifetime access on any device. Join the FASL list to get first access and launch pricing when the next course opens.</div>
       </div>
       <button class="btn-red" onclick="window.open('https://learn.fitnessasasecondlanguage.com/','_blank','noopener')">Get Access to FASL →</button>
@@ -2648,25 +2679,25 @@ nav.nav-open .nav-toggle span:nth-child(3) { transform: translateY(-7px) rotate(
       <div style="display:flex;flex-direction:column;gap:16px">
         <div style="background:rgba(0,0,0,0.15);padding:28px 32px;display:flex;justify-content:space-between;align-items:center;cursor:pointer" onclick="window.open('https://learn.fitnessasasecondlanguage.com/','_blank','noopener')">
           <div>
-            <div style="font-size:10px;font-weight:700;letter-spacing:0.18em;text-transform:uppercase;color:rgba(255,255,255,0.5);margin-bottom:6px">Step 1</div>
+            <div style="font-size:12px;font-weight:700;letter-spacing:0.18em;text-transform:uppercase;color:rgba(255,255,255,0.5);margin-bottom:6px">Step 1</div>
             <div style="font-family:'Bebas Neue',sans-serif;font-size:24px;color:var(--white);letter-spacing:0.04em">FASL Education</div>
-            <div style="font-size:12px;font-weight:300;color:rgba(255,255,255,0.6);margin-top:4px">Build your foundation and frameworks</div>
+            <div style="font-size:14px;font-weight:300;color:rgba(255,255,255,0.6);margin-top:4px">Build your foundation and frameworks</div>
           </div>
           <div style="font-size:20px;color:rgba(255,255,255,0.4)">→</div>
         </div>
         <div style="background:rgba(0,0,0,0.15);padding:28px 32px;display:flex;justify-content:space-between;align-items:center;cursor:pointer" onclick="showPage('mentorship')">
           <div>
-            <div style="font-size:10px;font-weight:700;letter-spacing:0.18em;text-transform:uppercase;color:rgba(255,255,255,0.5);margin-bottom:6px">Step 2</div>
+            <div style="font-size:12px;font-weight:700;letter-spacing:0.18em;text-transform:uppercase;color:rgba(255,255,255,0.5);margin-bottom:6px">Step 2</div>
             <div style="font-family:'Bebas Neue',sans-serif;font-size:24px;color:var(--white);letter-spacing:0.04em">Playmaker Mentorship</div>
-            <div style="font-size:12px;font-weight:300;color:rgba(255,255,255,0.6);margin-top:4px">1:1 strategy and accountability with Michael</div>
+            <div style="font-size:14px;font-weight:300;color:rgba(255,255,255,0.6);margin-top:4px">1:1 strategy and accountability with Michael</div>
           </div>
           <div style="font-size:20px;color:rgba(255,255,255,0.4)">→</div>
         </div>
         <div style="background:rgba(0,0,0,0.15);padding:28px 32px;display:flex;justify-content:space-between;align-items:center;cursor:pointer" onclick="location.href='/frontoffice'">
           <div>
-            <div style="font-size:10px;font-weight:700;letter-spacing:0.18em;text-transform:uppercase;color:rgba(255,255,255,0.5);margin-bottom:6px">Step 3 · Coming Soon</div>
+            <div style="font-size:12px;font-weight:700;letter-spacing:0.18em;text-transform:uppercase;color:rgba(255,255,255,0.5);margin-bottom:6px">Step 3 · Coming Soon</div>
             <div style="font-family:'Bebas Neue',sans-serif;font-size:24px;color:var(--white);letter-spacing:0.04em">Playmaker Front Office</div>
-            <div style="font-size:12px;font-weight:300;color:rgba(255,255,255,0.6);margin-top:4px">Community, peer accountability, group sessions. Join the waitlist</div>
+            <div style="font-size:14px;font-weight:300;color:rgba(255,255,255,0.6);margin-top:4px">Community, peer accountability, group sessions. Join the waitlist</div>
           </div>
           <div style="font-size:20px;color:rgba(255,255,255,0.4)">→</div>
         </div>
