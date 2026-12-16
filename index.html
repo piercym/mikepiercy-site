@@ -1257,6 +1257,17 @@ nav {
 .home-hero-form .fd-brief .fd-btn { font-size: 13px !important; min-height: 58px !important; padding: 16px 32px !important; }
 .home-hero-note { font-size: 13px; color: rgba(255,255,255,0.45); }
 @media (max-width: 960px) { .hero-router .r-label, .hero-router .router-ppg { font-size: 16px; } }
+
+/* ══ ALIGNMENT + HERO TEXT (Dec 2026) ══ */
+.eyebrow { align-items: flex-start; line-height: 1.4; }
+.eyebrow-dot { flex-shrink: 0; margin-top: calc(0.7em - 4px); }
+.home-hero-left { container-type: inline-size; }
+.home-hero .eyebrow { font-size: 14px; letter-spacing: 0.14em; white-space: normal; }
+@container (min-width: 420px) { .home-hero .eyebrow { font-size: clamp(12px, 2.5cqi, 15px); white-space: nowrap; } }
+.hero-router button { display: flex; flex-direction: column; justify-content: flex-start; }
+.home-hero-sub { font-size: 18px; max-width: 520px; }
+.hero-router, .hero-brief-label, .home-hero-form, .home-hero-note { width: 100%; max-width: 600px; }
+.hero-lead { font-size: 18px; line-height: 1.75; max-width: 540px; }
 </style>
 
   <!-- Flodesk Universal Script -->
@@ -1730,7 +1741,7 @@ nav.nav-open .nav-toggle span:nth-child(3) { transform: translateY(-7px) rotate(
         <span class="text-red">BEHIND</span><br>
         THE STANDARD.
       </h1>
-      <p class="body-text-light" style="margin-bottom:28px">34 years in the game. Zero shortcuts taken. This is what it looks like when someone actually does the work.</p>
+      <p class="body-text-light hero-lead" style="margin-bottom:28px">34 years in the game. Zero shortcuts taken. This is what it looks like when someone actually does the work.</p>
       <button class="btn-red" onclick="showPage('contact')">Work With Michael →</button>
     </div>
     <div class="about-hero-photo">
@@ -2189,7 +2200,7 @@ nav.nav-open .nav-toggle span:nth-child(3) { transform: translateY(-7px) rotate(
         <span>Performance Training</span>
       </div>
       <h1 class="train-hero-headline">TRAIN WITH<br>SOMEONE<br>WHO'S BEEN<br><span class="text-red">THERE.</span></h1>
-      <p class="body-text" style="margin-bottom:32px">Elite performance training built on sports science and delivered by a former pro athlete with 34+ years of coaching experience. Not a program. A standard.</p>
+      <p class="body-text hero-lead" style="margin-bottom:32px">Elite performance training built on sports science and delivered by a former pro athlete with 34+ years of coaching experience. Not a program. A standard.</p>
       <button class="btn-red" onclick="showPage('contact')">Inquire About Training →</button>
     </div>
     <div class="train-hero-photo">
@@ -2329,8 +2340,8 @@ nav.nav-open .nav-toggle span:nth-child(3) { transform: translateY(-7px) rotate(
       <h1 style="font-family:'Bebas Neue',sans-serif;font-size:clamp(72px,9vw,130px);line-height:0.88;letter-spacing:0.02em;color:var(--white);margin-bottom:24px">
         TRAIN LIKE<br>AN ATHLETE.<br><span style="color:var(--red)">PERFORM<br>FOR LIFE.</span>
       </h1>
-      <p class="body-text-light" style="max-width:440px;margin-bottom:16px">Most fitness apps are built for beginners or bodybuilders. Neither works for you. You're not trying to lose 20 pounds or compete on a stage.</p>
-      <p class="body-text-light" style="max-width:440px;margin-bottom:40px">You want to move well, feel strong, and keep performing at a high level for decades. That's exactly what Perform is built for.</p>
+      <p class="body-text-light hero-lead" style="margin-bottom:16px">Most fitness apps are built for beginners or bodybuilders. Neither works for you. You're not trying to lose 20 pounds or compete on a stage.</p>
+      <p class="body-text-light hero-lead" style="margin-bottom:40px">You want to move well, feel strong, and keep performing at a high level for decades. That's exactly what Perform is built for.</p>
       <div style="display:flex;gap:12px;flex-wrap:wrap">
         <a href="https://performbymp.com/" target="_blank" rel="noopener" class="btn-red" style="text-decoration:none">Get Access to Perform →</a>
         <a href="https://performbymp.com/" target="_blank" rel="noopener" class="btn-outline-white" style="text-decoration:none">View All Programs</a>
@@ -2495,8 +2506,8 @@ nav.nav-open .nav-toggle span:nth-child(3) { transform: translateY(-7px) rotate(
       <h1 style="font-family:'Bebas Neue',sans-serif;font-size:clamp(64px,8vw,115px);line-height:0.88;letter-spacing:0.02em;color:var(--white);margin-bottom:28px">
         SPEAK THE<br>LANGUAGE OF<br><span style="color:var(--red)">ELITE<br>COACHING.</span>
       </h1>
-      <p class="body-text-light" style="max-width:440px;margin-bottom:16px">Most coaches know how to train people. Far fewer know how to think about training the way the best coaches in the world do.</p>
-      <p class="body-text-light" style="max-width:440px;margin-bottom:40px">Fitness as a Second Language (FASL) bridges the gap between textbook exercise science and real-world coaching application — giving you the language, the frameworks, and the perspective to operate at the highest level of this profession.</p>
+      <p class="body-text-light hero-lead" style="margin-bottom:16px">Most coaches know how to train people. Far fewer know how to think about training the way the best coaches in the world do.</p>
+      <p class="body-text-light hero-lead" style="margin-bottom:40px">Fitness as a Second Language (FASL) bridges the gap between textbook exercise science and real-world coaching application — giving you the language, the frameworks, and the perspective to operate at the highest level of this profession.</p>
       <div style="display:flex;gap:12px;flex-wrap:wrap">
         <button class="btn-red" onclick="window.open('https://learn.fitnessasasecondlanguage.com/','_blank','noopener')">Get Access to FASL →</button>
         <button class="btn-outline-white" onclick="window.open('https://learn.fitnessasasecondlanguage.com/courses','_blank','noopener')">Explore the Curriculum</button>
@@ -2788,7 +2799,7 @@ nav.nav-open .nav-toggle span:nth-child(3) { transform: translateY(-7px) rotate(
         <span>Get In Touch</span>
       </div>
       <h1 class="contact-hero-headline">LET'S<br><span class="text-red">TALK.</span></h1>
-      <p class="body-text-light" style="margin-bottom:40px">Whether you're looking to train, book a speaking engagement, or explore consulting — fill out the form and I'll get back to you personally within 48 hours.</p>
+      <p class="body-text-light hero-lead" style="margin-bottom:40px">Whether you're looking to train, book a speaking engagement, or explore consulting — fill out the form and I'll get back to you personally within 48 hours.</p>
       <div class="contact-info-block">
         <span class="contact-info-label">Speaking & Brand Partnerships</span>
         <div class="contact-info-value">Use the form and select<br>Speaking Inquiry</div>
@@ -2866,7 +2877,7 @@ nav.nav-open .nav-toggle span:nth-child(3) { transform: translateY(-7px) rotate(
   <section class="media-hero">
     <div class="eyebrow eyebrow-light" style="margin-bottom:24px"><div class="eyebrow-dot"></div><span>Press · Podcasts · Presentations</span></div>
     <h1 style="font-family:'Bebas Neue',sans-serif;font-size:clamp(64px,8vw,120px);line-height:0.9;color:var(--white);letter-spacing:0.02em">IN THE<br><span style="color:var(--red)">MEDIA.</span></h1>
-    <p class="body-text-light" style="max-width:560px;margin-top:20px">Features, interviews, and conference sessions. Producers and event planners: for interviews, bios, or headshots, reach out through the contact page.</p>
+    <p class="body-text-light hero-lead" style="max-width:560px;margin-top:20px">Features, interviews, and conference sessions. Producers and event planners: for interviews, bios, or headshots, reach out through the contact page.</p>
     <div style="display:flex;gap:12px;flex-wrap:wrap;margin-top:28px">
       <button class="btn-red" onclick="showPage('contact')">Media &amp; Speaking Inquiries →</button>
       <a class="btn-outline-white" href="/Michael-Piercy-Speaker-One-Sheet.pdf" download style="text-decoration:none">Speaker One-Sheet (PDF)</a>
