@@ -765,6 +765,11 @@ nav {
   border: 2px solid rgba(255,255,255,0.15);
 }
 
+.speak-honors { background: var(--black); padding: 44px 64px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 32px; }
+.speak-honor { border-left: 3px solid var(--red); padding-left: 20px; }
+.speak-honor-title { font-family: 'Barlow Condensed', sans-serif; font-weight: 700; font-size: 24px; line-height: 1.15; letter-spacing: 0.02em; text-transform: uppercase; color: var(--white); }
+.speak-honor-sub { font-size: 15px; line-height: 1.5; color: rgba(255,255,255,0.7); margin-top: 6px; }
+@media (max-width: 900px) { .speak-honors { padding: 36px 24px; grid-template-columns: 1fr; gap: 24px; } }
 .speak-gallery { background: var(--black); padding: 100px 64px; }
 .speak-gallery-sub { font-size: 16px; font-weight: 300; line-height: 1.7; color: rgba(255,255,255,0.7); max-width: 560px; }
 .speak-gallery-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; margin-top: 56px; }
@@ -1986,6 +1991,21 @@ nav.nav-open .nav-toggle span:nth-child(3) { transform: translateY(-7px) rotate(
       <div class="logo-strip-item"><img class="logo-strip-img logo-menshealth" src="./images/partners/menshealth.png" alt="Men's Health" loading="lazy" /></div>
       <div class="logo-strip-item"><img class="logo-strip-img logo-shape" src="./images/partners/shape.png" alt="Shape" loading="lazy" /></div>
       <div class="logo-strip-item"><img class="logo-strip-img logo-core" src="./images/partners/core.png" alt="Core Health &amp; Fitness" loading="lazy" /></div>
+    </div>
+  </div>
+
+  <div class="speak-honors">
+    <div class="speak-honor">
+      <div class="speak-honor-title">2017 IDEA Personal Trainer of the Year</div>
+      <div class="speak-honor-sub">IDEA Health &amp; Fitness Association</div>
+    </div>
+    <div class="speak-honor">
+      <div class="speak-honor-title">Hall of Fame, Inaugural Class of 2027</div>
+      <div class="speak-honor-sub">Armor of God Sports, Entertainment &amp; Leadership</div>
+    </div>
+    <div class="speak-honor">
+      <div class="speak-honor-title">Men's Health Bestselling Author</div>
+      <div class="speak-honor-sub"><em>30 Minute Shred</em></div>
     </div>
   </div>
 
