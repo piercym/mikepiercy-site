@@ -2892,10 +2892,14 @@ nav.nav-open .nav-toggle span:nth-child(3) { transform: translateY(-7px) rotate(
         e.preventDefault();
         const form = e.target;
         const data = new FormData(form);
-        const res = await fetch(form.action, {
+        const send = (url) => fetch(url, {
           method: 'POST', body: data,
           headers: { 'Accept': 'application/json' }
         });
+        // Speaking inquiries go to speaking@mikepiercy.com; everything else uses the default form.
+        const isSpeaking = data.get('inquiry_type') === 'Speaking & Events';
+        let res = await send(isSpeaking ? 'https://formspree.io/f/mzegyweg' : form.action).catch(() => null);
+        if (isSpeaking && !(res && res.ok)) res = await send(form.action);
         if (res.ok) {
           form.reset();
           document.getElementById('form-success').style.display = 'block';
