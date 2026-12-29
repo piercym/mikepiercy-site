@@ -783,6 +783,11 @@ nav {
 @media (max-width: 900px) { .speak-gallery { padding: 72px 24px; } .speak-gallery-grid { grid-template-columns: repeat(2, 1fr); gap: 14px; } }
 @media (max-width: 560px) { .speak-gallery-grid { gap: 10px; margin-top: 36px; } .speak-shot figcaption { padding-top: 8px; margin-top: 8px; border-top-width: 2px; } .speak-shot-kicker { font-size: 9px; letter-spacing: 0.14em; } .speak-shot-title { font-size: 14px; } }
 
+.speak-quote { background: var(--red); padding: 80px 64px; margin: 0; }
+.speak-quote blockquote { margin: 0 auto; max-width: 980px; font-family: 'Barlow Condensed', sans-serif; font-weight: 600; font-size: clamp(24px, 2.6vw, 34px); line-height: 1.35; color: var(--white); }
+.speak-quote figcaption { margin: 28px auto 0; max-width: 980px; color: var(--white); font-size: 16px; line-height: 1.5; }
+.speak-quote figcaption strong { display: block; font-family: 'Barlow Condensed', sans-serif; font-weight: 800; font-size: 22px; letter-spacing: 0.04em; text-transform: uppercase; }
+@media (max-width: 900px) { .speak-quote { padding: 56px 24px; } }
 .speak-topics {
   background: var(--white); padding: 100px 64px;
 }
@@ -2043,6 +2048,11 @@ nav.nav-open .nav-toggle span:nth-child(3) { transform: translateY(-7px) rotate(
       </figure>
     </div>
   </section>
+
+  <figure class="speak-quote">
+    <blockquote>“When I was looking for a keynote speaker for our 2025 CoreFit Summit in DC, Michael was someone I knew would be a great fit. … He has a great ability to connect with people, and you can tell he genuinely cares about helping others succeed. … I would highly recommend him as a speaker, educator, and someone who truly cares about the future of our industry.”</blockquote>
+    <figcaption><strong>Jamie Nicholls</strong>Director of Programming and Education, Core Health &amp; Fitness</figcaption>
+  </figure>
 
   <section class="speak-topics">
     <div class="eyebrow eyebrow-dark">
